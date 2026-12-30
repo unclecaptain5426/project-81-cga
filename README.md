@@ -2,4 +2,4 @@
 
 ## HOME
 
-[* [https://github.com/unclecaptain5426/project-81-cga/blob/main/GALLERY.md](Gallery)]
+[Gallery](https://github.com/unclecaptain5426/project-81-cga/blob/main/GALLERY.md)
